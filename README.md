@@ -6,7 +6,7 @@
 
 <h3 align="center">
   Keep your Mac awake while Claude Code or Codex runs —<br>
-  and know the moment a task finishes.
+  and get notified the moment a task finishes.
 </h3>
 
 <p align="center">
