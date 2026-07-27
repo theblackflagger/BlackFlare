@@ -10,7 +10,7 @@
 </h3>
 
 <p align="center">
-  <a href="https://theblackflagger.gumroad.com/l/blackflare">
+  <a href="https://blackflare.dev">
     <img src="https://img.shields.io/badge/-Download-ff9600?style=for-the-badge" alt="Download">
   </a>
   <a href="https://blackflare.dev/docs">
@@ -29,8 +29,8 @@
 </h4>
 
 <p align="center">
-  The app is closed-source. Its documentation lives at
-  <a href="https://blackflare.dev/docs">blackflare.dev/docs</a>.
+  Get BlackFlare — and read the docs — at
+  <a href="https://blackflare.dev"><strong>blackflare.dev</strong></a>.
 </p>
 
 <br>
@@ -178,24 +178,6 @@ Full details in the [privacy policy](https://blackflare.dev/privacy-policy).
 
 <br>
 
-## Get BlackFlare
-
-<p align="center">
-  <a href="https://theblackflagger.gumroad.com/l/blackflare">
-    <img src="https://img.shields.io/badge/-Download%20BlackFlare-ff9600?style=for-the-badge" alt="Download BlackFlare">
-  </a>
-</p>
-
-A notarized disk image, signed with a Developer ID and stapled. Drag it into
-`/Applications` and the flare icon appears in your menu bar — there is no Dock
-icon and no window. That is the whole app.
-
-**It is not on the Mac App Store, and it can't be.** The App Store mandates the
-App Sandbox, which would block reading your Claude token, launching the `claude`
-CLI, and writing to `~/.claude` — which is to say, most of the app.
-
-<br>
-
 ## Documentation
 
 | Guide                                                              | What's in it                                        |
@@ -229,12 +211,16 @@ the [contact page](https://blackflare.dev/contact) rather than a public issue.
 <p align="center">
   <img src="images/theblackflagger-mark.png" width="18" alt="">
   Built by <a href="https://theblackflagger.com">The Black Flagger</a> ·
-  <a href="https://blackflare.dev">blackflare.dev</a>
+  <a href="https://blackflare.dev">blackflare.dev</a> ·
+  <a href="https://tintrungnguyen.com">tintrungnguyen.com</a>
 </p>
 
 <p align="center">
   <a href="https://x.com/blackflaggerdev">
     <img src="https://img.shields.io/badge/-@blackflaggerdev-000000?style=for-the-badge&logo=x&logoColor=white" alt="X">
+  </a>
+  <a href="https://x.com/tin_trungnguyen">
+    <img src="https://img.shields.io/badge/-@tin__trungnguyen-000000?style=for-the-badge&logo=x&logoColor=white" alt="X">
   </a>
   <a href="https://blackflare.dev/contact">
     <img src="https://img.shields.io/badge/-Contact-6e6e73?style=for-the-badge" alt="Contact">
