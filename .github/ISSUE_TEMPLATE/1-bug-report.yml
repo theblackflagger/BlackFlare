@@ -1,0 +1,154 @@
+name: 🐞 Bug report
+description: Something in BlackFlare is broken or behaving unexpectedly.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. The fields below are the ones
+        that usually decide whether a bug can be fixed in one pass or takes three
+        rounds of questions — please fill in what you can.
+
+  - type: checkboxes
+    id: prechecks
+    attributes:
+      label: Before you file
+      options:
+        - label: I read the [troubleshooting guide](https://blackflare.dev/docs/troubleshooting)
+          required: true
+        - label: I searched the [existing issues](https://github.com/theblackflagger/BlackFlare/issues?q=is%3Aissue) and this isn't a duplicate
+          required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: BlackFlare version
+      description: Shown in Settings… → About, exactly in this shape.
+      placeholder: "1.0.0 (1)"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: macos
+    attributes:
+      label: macOS version
+      options:
+        - macOS 26 (Tahoe)
+        - macOS 15 (Sequoia)
+        - macOS 14 (Sonoma)
+        - macOS 13 (Ventura)
+        - Other / beta — I'll say which below
+    validations:
+      required: true
+
+  - type: dropdown
+    id: chip
+    attributes:
+      label: Mac
+      options:
+        - Apple silicon
+        - Intel
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of BlackFlare?
+      options:
+        - Keep Mac awake
+        - Notifications — desktop banners
+        - Notifications — Telegram or Slack delivery
+        - Switching model, permission mode, effort or thinking
+        - Usage limits and the menu bar percentage
+        - Menu bar, menu, or the keyboard shortcut
+        - Settings, onboarding, or launch at login
+        - Something else
+    validations:
+      required: true
+
+  - type: dropdown
+    id: agent
+    attributes:
+      label: Which agent were you using?
+      multiple: true
+      options:
+        - Claude Code
+        - Codex
+    validations:
+      required: true
+
+  - type: dropdown
+    id: host
+    attributes:
+      label: Where was the session running?
+      multiple: true
+      options:
+        - A terminal (Terminal, iTerm2, Warp, Ghostty, WezTerm, …)
+        - VS Code family (VS Code, Cursor, Windsurf, …)
+        - JetBrains IDE
+        - ChatGPT desktop app
+        - Not applicable
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What went wrong, and what did you expect instead?
+      placeholder: |
+        Expected: a banner when the session finished.
+        Actual: nothing fired, and the menu still showed the old model.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: The smallest sequence that brings the bug back.
+      placeholder: |
+        1. Enable "Task finished" in Settings… → Notifications
+        2. Start a Claude Code session in a terminal
+        3. Let it finish a turn
+        4. No banner appears
+    validations:
+      required: true
+
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: How often does it happen?
+      options:
+        - Every time
+        - Most of the time
+        - Occasionally
+        - It happened once
+    validations:
+      required: false
+
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics (optional, but it speeds things up a lot)
+      description: |
+        Turn on **Settings… → General → Advanced → Show Debug tab**, reproduce the
+        bug, then use **Export…** in the Debug tab and attach the bundle — or paste
+        the relevant log lines here.
+
+        The bundle holds app and OS versions, a preferences snapshot, permission
+        states, and the current run's log. Logs are redacted at the source: no
+        tokens, no credentials, and no contents of your config files.
+      render: text
+    validations:
+      required: false
+
+  - type: input
+    id: source
+    attributes:
+      label: Where did you get BlackFlare?
+      placeholder: "Gumroad"
+    validations:
+      required: false

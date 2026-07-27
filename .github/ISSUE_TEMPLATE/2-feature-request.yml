@@ -1,0 +1,62 @@
+name: ✨ Feature request
+description: Something is missing, or could work better.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        BlackFlare stays deliberately small — a menu bar app for Claude Code and
+        Codex, not a dashboard. The requests that land are the ones that explain
+        the moment they'd save you, so please spend a line or two on that.
+
+  - type: checkboxes
+    id: prechecks
+    attributes:
+      label: Before you file
+      options:
+        - label: I searched the [existing issues](https://github.com/theblackflagger/BlackFlare/issues?q=is%3Aissue) and nobody has asked for this yet
+          required: true
+
+  - type: textarea
+    id: request
+    attributes:
+      label: What would you like BlackFlare to do?
+      placeholder: Describe the feature as you'd want to use it.
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: What are you doing today instead?
+      description: The workaround you're living with, and where it hurts. This is the part that decides priority.
+      placeholder: |
+        Right now I keep a second terminal open just to watch…
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of BlackFlare does it touch?
+      options:
+        - Keep Mac awake
+        - Notifications — desktop banners
+        - Notifications — Telegram, Slack, or another channel
+        - Switching model, permission mode, effort or thinking
+        - Usage limits and thresholds
+        - Menu bar, menu, or the keyboard shortcut
+        - Settings, onboarding, or launch at login
+        - A provider BlackFlare doesn't support yet
+        - Something else
+    validations:
+      required: true
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: Mockups, links, or how another tool solves it.
+    validations:
+      required: false

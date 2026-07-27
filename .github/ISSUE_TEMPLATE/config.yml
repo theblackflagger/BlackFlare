@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🛟 Troubleshooting guide
+    url: https://blackflare.dev/docs/troubleshooting
+    about: Start here — no banners, no usage numbers, and a menu that won't update are all covered.
+  - name: 📖 Documentation
+    url: https://blackflare.dev/docs
+    about: Setup, notifications, Telegram & Slack, switching defaults, usage limits.
+  - name: ✉️ Purchases, licences & security reports
+    url: https://blackflare.dev/contact
+    about: Anything involving your licence, your payment, or a vulnerability — please don't post it publicly.
