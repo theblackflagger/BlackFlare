@@ -37,6 +37,8 @@
 
 ---
 
+![Keep your Mac awake, switch defaults, and watch usage from the menu bar](images/01-keep-mac-awake.png)
+
 You kicked off a long Claude Code or Codex run and stepped away — but a sleeping
 Mac is a stalled agent, and your overnight refactor pauses halfway. BlackFlare
 fixes that first: while a session is running it keeps your Mac awake, then lets
@@ -48,26 +50,6 @@ and **Codex**. The instant a session finishes — or needs your input — it tap
 on the shoulder. Keep those alerts on your Mac, or forward them to Telegram or
 Slack so you can step away and actually touch some grass. Every session counts:
 the CLI in your terminal and agents running inside VS Code or JetBrains.
-
-![Keep your Mac awake, switch defaults, and watch usage from the menu bar](images/01-keep-mac-awake.png)
-
-<br>
-
-## Keep your Mac awake
-
-While any Claude or Codex session is actively running, BlackFlare holds a macOS
-power assertion so your Mac never idle-sleeps mid-turn — the failure mode that
-kills a long silent tool call: a build, a test suite, a `sleep 120` that streams
-nothing to the transcript.
-
-It is fully automatic. A session counts as running from the moment you submit a
-prompt, and stops counting the second it finishes a turn, asks you a question, or
-you interrupt it — so a session parked on an unanswered question does **not** keep
-your Mac up. The menu shows a live count of how many sessions are holding it
-awake. Keep just the system up (like `caffeinate -i`), or the display too.
-
-No `caffeinate` process, no IOKit, no helper — one `ProcessInfo` activity that
-shows up honestly in `pmset -g assertions`.
 
 <br>
 
@@ -90,6 +72,24 @@ forwarded to **Telegram** (a bot you create with @BotFather) and **Slack** (an
 incoming webhook). Turn on **smart away** and the remote channels only fire while
 you actually are away — screen locked, or two minutes without input. Desktop
 banners are never gated by it.
+
+<br>
+
+## Keep your Mac awake
+
+While any Claude or Codex session is actively running, BlackFlare holds a macOS
+power assertion so your Mac never idle-sleeps mid-turn — the failure mode that
+kills a long silent tool call: a build, a test suite, a `sleep 120` that streams
+nothing to the transcript.
+
+It is fully automatic. A session counts as running from the moment you submit a
+prompt, and stops counting the second it finishes a turn, asks you a question, or
+you interrupt it — so a session parked on an unanswered question does **not** keep
+your Mac up. The menu shows a live count of how many sessions are holding it
+awake. Keep just the system up (like `caffeinate -i`), or the display too.
+
+No `caffeinate` process, no IOKit, no helper — one `ProcessInfo` activity that
+shows up honestly in `pmset -g assertions`.
 
 <br>
 
