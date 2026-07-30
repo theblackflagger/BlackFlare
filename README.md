@@ -35,8 +35,6 @@
 
 <br>
 
----
-
 ![Keep your Mac awake, switch defaults, and watch usage from the menu bar](images/01-keep-mac-awake.png)
 
 You kicked off a long Claude Code or Codex run and stepped away — but a sleeping
