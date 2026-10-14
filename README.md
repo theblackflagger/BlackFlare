@@ -35,7 +35,7 @@
 
 <br>
 
-![Keep your Mac awake, switch defaults, and watch usage from the menu bar](images/01-keep-mac-awake.png)
+![Mission control for Claude Code and Codex: the BlackFlare menu, open under the menu bar](images/01-overview.jpg)
 
 You kicked off a long Claude Code or Codex run and stepped away — but a sleeping
 Mac is a stalled agent, and your overnight refactor pauses halfway. BlackFlare
@@ -53,7 +53,7 @@ the CLI in your terminal and agents running inside VS Code or JetBrains.
 
 ## Know the second it needs you
 
-![Desktop, Telegram, and Slack banners for one event](images/02-notifications.png)
+![Know the second Claude needs you: the macOS, Telegram, and Slack banners for one event](images/03-notification.jpg)
 
 Native macOS banners the instant a Claude Code session **waits for your input**
 or **finishes a task** — for terminal _and_ IDE sessions alike, each its own
@@ -62,8 +62,6 @@ VS Code / Cursor / Windsurf / JetBrains window, your terminal (Terminal, iTerm2,
 Warp, Ghostty, WezTerm — detected generically, no hardcoded list), or the ChatGPT
 desktop app. Codex reports every turn end as _finished_ — its session files carry
 no waiting signal, so BlackFlare never guesses one.
-
-![Alerts follow you to Telegram and Slack](images/03-phone-alerts.png)
 
 Every alert — waiting, finished, usage threshold, both providers — can also be
 forwarded to **Telegram** (a bot you create with @BotFather) and **Slack** (an
@@ -74,6 +72,8 @@ banners are never gated by it.
 <br>
 
 ## Keep your Mac awake
+
+![Awake while agents run, asleep when they're done, even with the lid closed: the Keep Mac awake submenu](images/02-keep-awake.jpg)
 
 While any Claude or Codex session is actively running, BlackFlare holds a macOS
 power assertion so your Mac never idle-sleeps mid-turn — the failure mode that
@@ -86,12 +86,25 @@ you interrupt it — so a session parked on an unanswered question does **not** 
 your Mac up. The menu shows a live count of how many sessions are holding it
 awake. Keep just the system up (like `caffeinate -i`), or the display too.
 
-No `caffeinate` process, no IOKit, no helper — one `ProcessInfo` activity that
-shows up honestly in `pmset -g assertions`.
+Closing the lid normally wins over any power assertion and sleeps the Mac. Turn
+on **Keep working while the lid is closed** and a running session keeps your Mac
+working after you shut it, no external display required — the screen goes dark,
+the machine does not. It is opt-in, applies while plugged in, on battery, or
+both, and pauses at a battery floor you set (10% by default) so a long run never
+drains you dry. Normal sleep comes back the moment your sessions finish, and on
+every exit path too — quit, crash, even a forced shutdown.
+
+No `caffeinate` process, no IOKit — one `ProcessInfo` activity that shows up
+honestly in `pmset -g assertions`. The lid-closed option is the one exception:
+it uses a small helper you approve once in **System Settings → Login Items**,
+which flips the same flag as `pmset disablesleep` only while a session is
+running. A _Remove Helper…_ button uninstalls it whenever you like.
 
 <br>
 
 ## Mission control for your defaults
+
+![Switch defaults in a click: the Model submenu open in the menu](images/05-switch-defaults.jpg)
 
 Pick your model, permission mode, effort level, and thinking mode straight from
 the menu bar. No flags to remember, no hand-edited JSON.
@@ -114,6 +127,8 @@ and verified before the rename commits. Changes apply to your **next** session.
 
 ## Usage, in plain sight
 
+![See usage limits before you hit them: Claude's and Codex's limits with their reset times](images/04-usage-limits.jpg)
+
 Your Claude plan utilization — the same numbers `/usage` reports — as bars in the
 menu, plus the session percentage next to the menu bar icon, with reset times.
 Codex usage comes from the local snapshot Codex itself writes: no token, no
@@ -126,15 +141,9 @@ run into the wall.
 
 ## Tune it to your workflow
 
-![Alert on waiting, finished, or usage thresholds](images/04-settings-notifications.png)
-
-Decide **what** fires…
-
-![Route alerts anywhere; stay quiet at your desk](images/05-settings-delivery.png)
-
-…and **where** it goes. Every channel has a _Send test message_ button and shows
-its last delivery error inline, so a broken webhook tells you immediately instead
-of silently swallowing your alerts.
+Decide **what** fires and **where** it goes. Every channel has a _Send test
+message_ button and shows its last delivery error inline, so a broken webhook
+tells you immediately instead of silently swallowing your alerts.
 
 There is a global keyboard shortcut for the menu, too — set it in Settings and it
 pops open from any app. It is registered through Carbon, so it needs **no**
