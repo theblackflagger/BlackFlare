@@ -226,8 +226,8 @@ the [contact page](https://blackflare.dev/contact) rather than a public issue.
   <a href="https://x.com/blackflaggerdev">
     <img src="https://img.shields.io/badge/-@blackflaggerdev-000000?style=for-the-badge&logo=x&logoColor=white" alt="X">
   </a>
-  <a href="https://x.com/tin_trungnguyen">
-    <img src="https://img.shields.io/badge/-@tin__trungnguyen-000000?style=for-the-badge&logo=x&logoColor=white" alt="X">
+  <a href="https://x.com/tinpirate">
+    <img src="https://img.shields.io/badge/-@tinpirate-000000?style=for-the-badge&logo=x&logoColor=white" alt="X">
   </a>
   <a href="https://blackflare.dev/contact">
     <img src="https://img.shields.io/badge/-Contact-6e6e73?style=for-the-badge" alt="Contact">
